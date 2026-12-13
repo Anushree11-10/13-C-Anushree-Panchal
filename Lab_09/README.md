@@ -16,6 +16,6 @@ Each program is saved as an output/code screenshot (`.png`).
 
 | **`Program5.png`** | **Swapping Using Pointers** | Dereferencing pointer variables (`*`) to swap two numbers directly in memory. |
 
-| **`Program6.png`** | **Using Structure (`struct`)** | Grouping different employees record to store and display values on the basis of specific condition. |
+| **`Program6.png`** | **Using Structure (`struct`)** | Grouping different employees record to store and display values on the basis of specific condition.|
 
 | **`Program7.png`** | **Demonstration of Union (`union`)** | Demonstrating shared memory allocation among different data members. |
